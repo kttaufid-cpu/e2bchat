@@ -62,6 +62,28 @@ export type {
   Pty,
 } from './sandbox/commands'
 
+export { Git } from './sandbox/git'
+export type {
+  GitRequestOpts,
+  GitCloneOpts,
+  GitInitOpts,
+  GitRemoteAddOpts,
+  GitHubCreateRepoOpts,
+  GitHubCreateRepoRemoteOpts,
+  GitHubRepoInfo,
+  GitCommitOpts,
+  GitAddOpts,
+  GitDeleteBranchOpts,
+  GitPushOpts,
+  GitPullOpts,
+  GitDangerouslyAuthenticateOpts,
+  GitConfigOpts,
+  GitConfigScope,
+  GitBranches,
+  GitFileStatus,
+  GitStatus,
+} from './sandbox/git'
+
 export { Sandbox }
 import { Sandbox } from './sandbox'
 
